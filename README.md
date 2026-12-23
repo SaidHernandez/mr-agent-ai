@@ -115,6 +115,27 @@ mr-agent-ai theme show   # preview the panel
 
 ---
 
+## Skills without the CLI
+
+The language skills are also published as standalone [Agent Skills](https://skills.sh) in [`skills/`](skills/). Install them into any project with [`npx skills`](https://github.com/vercel-labs/skills), no Go binary needed:
+
+```bash
+# Pick from the list
+npx skills add SaidHernandez/mr-agent-ai
+
+# Or install one skill for one agent
+npx skills add SaidHernandez/mr-agent-ai --skill go-best-practices -a claude-code
+```
+
+| Skill | Use it for |
+|-------|-----------|
+| [`go-best-practices`](skills/go-best-practices/SKILL.md) | Errors, context, concurrency, table-driven tests, `slog` |
+| [`java-best-practices`](skills/java-best-practices/SKILL.md) | Null safety and `Optional` |
+| [`python-best-practices`](skills/python-best-practices/SKILL.md) | Type hints, exceptions, context managers, Pydantic, logging |
+| [`typescript-best-practices`](skills/typescript-best-practices/SKILL.md) | Strict mode, `unknown` over `any`, type guards, async errors |
+
+---
+
 ## Releasing a New Version
 
 Tags and releases are created automatically on every merge to `main` using [conventional commits](https://www.conventionalcommits.org):
